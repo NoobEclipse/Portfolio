@@ -58,7 +58,7 @@
             <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono font-medium mb-4">
                 <span>PROJECT 02</span>
                 <span>•</span>
-                <span>ENVIRONMENTAL SIMULATOR</span>
+                <span>3D ECOLOGICAL SYSTEMS SIMULATION</span>
             </div>
 
             <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-6">
@@ -66,26 +66,26 @@
             </h1>
 
             <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-3xl mb-8">
-                An exploration game focused on spatial mechanics, custom lighting setups, and physics-based environmental interactions.
+                An interactive 3D desktop terrarium prototype centred on ecological balance and system-driven gameplay, where players manipulate Light, Temperature, and Water parameters to sustain a multi-species ecosystem.
             </p>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-slate-800/40 border border-slate-800">
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Role</span>
-                    <span class="text-sm font-semibold text-white">Solo Developer</span>
+                    <span class="text-sm font-semibold text-white">Solo Systems Programmer</span>
                 </div>
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Engine &amp; Language</span>
-                    <span class="text-sm font-semibold text-white">Unity &amp; C#</span>
+                    <span class="text-sm font-semibold text-white">Unity 3D &amp; C#</span>
                 </div>
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Timeframe</span>
-                    <span class="text-sm font-semibold text-white">Late 2025</span>
+                    <span class="text-sm font-semibold text-white">Early 2026</span>
                 </div>
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Project Type</span>
                     <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Personal Project
+                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Personal Prototype
                     </span>
                 </div>
             </div>
@@ -101,7 +101,7 @@
                 >
             </div>
             <p class="text-xs font-mono text-slate-500 text-right">
-                In-engine screenshot showcasing environment lighting and spatial layout.
+                In-engine screenshot showcasing the 3D desktop terrarium setup and lighting environment.
             </p>
         </section>
 
@@ -110,24 +110,27 @@
                 <div class="p-6 rounded-2xl bg-slate-800/40 border border-slate-800 space-y-4">
                     <h2 class="text-xl font-bold text-white mb-4">Project Overview</h2>
                     <p class="text-slate-300 text-sm leading-relaxed">
-                        Developed as a personal project in late 2025, this simulator focuses on translating level layout designs into interactive spatial mechanics. It was built to explore environmental storytelling, dynamic atmosphere, and subtle visual cues that guide player exploration.
+                        Developed in early 2026, Environmental Simulator explores turn-based ecological mechanics, dynamic 3D lighting, and UI-driven parameter manipulation. Players adjust real-time sliders for Light, Temperature, and Water to maintain fragile equilibrium inside a closed terrarium.
+                    </p>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        The core engineering challenge focused on building interdependent simulation loops in C# so adjustments to individual environmental variables cascade realistically across six distinct species and a shared organic waste pool.
                     </p>
                 </div>
 
                 <div class="p-6 rounded-2xl bg-slate-800/40 border border-slate-800 space-y-4">
-                    <h2 class="text-xl font-bold text-white mb-4">Key Mechanics &amp; Technical Features</h2>
+                    <h2 class="text-xl font-bold text-white mb-4">Key Systems &amp; Technical Features</h2>
                     <ul class="space-y-3">
                         <li class="flex items-start gap-3 text-sm text-slate-300">
                             <span class="text-emerald-400 font-bold">▹</span>
-                            <span>Implemented responsive player movement and physics-based environmental interactions.</span>
+                            <span><strong>Turn-Based Ecosystem Engine (SimulationManager):</strong> Calculates interdependent population deltas across six species—Producers (Sun Lichen, Filter Sponges), Primary Consumers (Rockhoppers, Scuttle Worms), Decomposers (Gloom Fungi), and Apex Predators (Cinder Beetles)—using predator-prey ratios, waste toxicity caps, and environmental penalties.</span>
                         </li>
                         <li class="flex items-start gap-3 text-sm text-slate-300">
                             <span class="text-emerald-400 font-bold">▹</span>
-                            <span>Designed modular, reusable C# scripts to streamline gameplay development.</span>
+                            <span><strong>Procedural Initialization &amp; Telemetry UI:</strong> Randomizes initial populations within tiered ranges at session start and binds real-time Light, Water, and Temperature sliders and population counters directly to TextMeshPro UI readouts.</span>
                         </li>
                         <li class="flex items-start gap-3 text-sm text-slate-300">
                             <span class="text-emerald-400 font-bold">▹</span>
-                            <span>Constructed environment layouts optimized for pacing, lighting mood, and player line-of-sight.</span>
+                            <span><strong>Third-Person Orbital Camera Controller:</strong> Computes Quaternion rotations from mouse input in LateUpdate() around the terrarium pivot with clamped vertical pitch angles (-25° to 30°) to prevent ground clipping.</span>
                         </li>
                     </ul>
                 </div>
@@ -137,9 +140,10 @@
                 <div class="p-6 rounded-2xl bg-slate-800/40 border border-slate-800">
                     <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider mb-4">Tech Tags</h3>
                     <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-emerald-400 text-xs font-mono border border-slate-800">Unity</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-emerald-400 text-xs font-mono border border-slate-800">Unity 3D</span>
                         <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">C#</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">Level Design</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">TextMeshPro</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">Simulation Logic</span>
                     </div>
                 </div>
 
@@ -147,8 +151,8 @@
                     <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider mb-2">Project Artifacts</h3>
                     <p class="text-xs text-slate-400 mb-4">Access repository on GitHub:</p>
                     <div class="space-y-2">
-                        <a href="https://github.com/NoobEclipse" target="_blank" class="flex items-center justify-between p-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-200 transition-colors">
-                            <span>GitHub Profile</span>
+                        <a href="https://github.com/NoobEclipse" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-200 transition-colors">
+                            <span>GitHub Profile &amp; Repos</span>
                             <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                         </a>
                     </div>
@@ -173,7 +177,7 @@
     </main>
 
     <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500 relative z-10">
-        <p>&copy; Charlie Eastwood. Game Production &amp; Design Portfolio.</p>
+        <p>&copy; Charlie Eastwood. Game Programmer &amp; Procedural Systems Portfolio.</p>
     </footer>
 
 </body>
