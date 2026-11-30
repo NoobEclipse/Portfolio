@@ -58,7 +58,7 @@
             <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono font-medium mb-4">
                 <span>PROJECT 01</span>
                 <span>•</span>
-                <span>2D TOP-DOWN SURVIVAL GAME</span>
+                <span>2D TOP-DOWN ARCADE SURVIVAL</span>
             </div>
 
             <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-6">
@@ -66,13 +66,13 @@
             </h1>
 
             <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-3xl mb-8">
-                A fast-paced 2D top-down shooter arena action game built in Unity with custom player controllers, modular wave spawner systems, dynamic enemy types and custom tilemap textures.
+                A fast-paced 2D top-down arcade survival shooter inspired by Journey of the Prairie King, featuring 360-degree cursor combat, timed weapon modifiers, bounds-aware wave spawning, and decoupled UI feedback systems.
             </p>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-slate-800/40 border border-slate-800">
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Role</span>
-                    <span class="text-sm font-semibold text-white">Lead Developer</span>
+                    <span class="text-sm font-semibold text-white">Solo Programmer &amp; Designer</span>
                 </div>
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Engine &amp; Language</span>
@@ -80,7 +80,7 @@
                 </div>
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Timeframe</span>
-                    <span class="text-sm font-semibold text-white">6 Weeks (2026)</span>
+                    <span class="text-sm font-semibold text-white">6-Week Cycle (2026)</span>
                 </div>
                 <div>
                     <span class="block text-xs font-mono text-slate-500 uppercase mb-1">Status</span>
@@ -107,25 +107,25 @@
                     <h2 class="text-xs font-mono font-semibold tracking-wider text-emerald-400 uppercase mb-2">Details</h2>
                     <h3 class="text-2xl font-bold text-white mb-4">Project Overview</h3>
                     <div class="text-slate-300 space-y-4 leading-relaxed text-sm sm:text-base">
-                        <p>Wizard Cultist was developed as an exploration into top-down action, UI experimentation, and scalable wave progression systems. The core gameplay loop requires the player to survive increasingly difficult waves of varied enemy types inside an enclosed space with varying abilities.</p>
-                        <p>Special emphasis was placed on juice and game feel: camera shake triggers on impact, power-ups to boost progression, dynamic enemy systems and responsive directional aiming tied to the arrow key inputs.</p>
+                        <p>Wizard Cultist was developed over a 6-week production cycle to reverse-engineer and adapt classic top-down arcade survival mechanics into a complete vertical prototype. Players control a wizard cultist fighting off escalating swarms of rogue cultists to achieve the highest possible score.</p>
+                        <p>Technical focus was placed on responsive C# mechanics scripting, modular singleton managers, custom collision handling, and tight visual feedback loops—refactoring an initial four-directional prototype into fluid 360-degree mouse-aimed combat.</p>
                     </div>
                 </div>
 
                 <div>
-                    <h3 class="text-xl font-bold text-white mb-4">Key Features &amp; Systems</h3>
+                    <h3 class="text-xl font-bold text-white mb-4">Key Systems &amp; Architecture</h3>
                     <ul class="space-y-3">
                         <li class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-800/30 border border-slate-800 text-sm text-slate-300">
                             <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span><strong>Custom 2D Controller:</strong> Vector-based movement and directional shooting.</span>
+                            <span><strong>360-Degree Cursor Combat &amp; Power-Ups:</strong> Built with Unity's Input System and Rigidbody2D, converting screen-space mouse coordinates into world space for an orbiting fire point alongside timed Rapid Fire and 3-way Shotgun Spread (-15°, 0°, +15°) modifiers.</span>
                         </li>
                         <li class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-800/30 border border-slate-800 text-sm text-slate-300">
                             <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span><strong>Wave Spawner Logic:</strong> ScriptableObject driven spawn tables allowing custom enemy spawn rates, health multipliers, speed multipliers and boss waves.</span>
+                            <span><strong>Bounds-Aware Wave &amp; Spawning System:</strong> Singleton WaveManager paired with an EnemySpawner that dynamically calculates inner perimeter wall bounds via SpriteRenderer bounds, scaling enemy counts exponentially, increasing movement speeds, and unlocking weighted enemy variants from Wave 4 onward.</span>
                         </li>
                         <li class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-800/30 border border-slate-800 text-sm text-slate-300">
                             <svg class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                            <span><strong>Tilemap Level Architecture:</strong> Polygon collider-based environment layers allowing for dynamic line-of-sight and obstacle collisions.</span>
+                            <span><strong>Health, Invincibility &amp; UI Pipeline:</strong> PlayerHealth collision triggers activate a timed invincibility window with Mathf.PingPong alpha oscillation, communicating directly with a centralized ScoreManager singleton to update heart sprites and the six-digit score HUD in real time.</span>
                         </li>
                     </ul>
                 </div>
@@ -137,17 +137,17 @@
                     <div class="flex flex-wrap gap-2">
                         <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-emerald-400 text-xs font-mono border border-slate-800">Unity 2D</span>
                         <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">C#</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">Aseprite</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">Tilemaps</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">Unity Input System</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 text-xs font-mono border border-slate-800">Custom Sprites</span>
                     </div>
                 </div>
 
                 <div class="p-6 rounded-2xl bg-slate-800/40 border border-slate-800">
                     <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider mb-2">Project Artifacts</h3>
-                    <p class="text-xs text-slate-400 mb-4">Access repository or play test build directly:</p>
+                    <p class="text-xs text-slate-400 mb-4">Access source code and repositories on GitHub:</p>
                     <div class="space-y-2">
-                        <a href="https://github.com/NoobEclipse" target="_blank" class="flex items-center justify-between p-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-200 transition-colors">
-                            <span>GitHub Repository</span>
+                        <a href="https://github.com/NoobEclipse" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-200 transition-colors">
+                            <span>GitHub Profile &amp; Repos</span>
                             <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                         </a>
                     </div>
@@ -172,7 +172,7 @@
     </main>
 
     <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500 relative z-10">
-        <p>&copy; Charlie Eastwood. Game Production &amp; Design Portfolio.</p>
+        <p>&copy; Charlie Eastwood. Game Programmer &amp; Procedural Systems Portfolio.</p>
     </footer>
 
 </body>
